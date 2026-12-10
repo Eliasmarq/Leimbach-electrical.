@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Leimbach Electrical | Contact</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Contact Leimbach Electrical</h1>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section>
+        <h2>Get in Touch</h2>
+
+        <img
+            src="images/building.jpg"
+            alt="Commercial building representing the local service area">
+
+        <p>
+            Have questions about an electrical project?
+            Leimbach Electrical serves Pratt, Kansas,
+            and surrounding communities.
+        </p>
+
+        <p>
+            Contact us to learn more about electrical
+            services for your home or business.
+        </p>
+    </section>
+
+    <section>
+        <h2>Contact Information</h2>
+
+        <p><strong>Location:</strong> Pratt, Kansas</p>
+
+        <p>
+            For current contact information and business
+            hours, please contact Leimbach Electrical directly.
+        </p>
+    </section>
+
+    <section>
+        <h2>Send Us a Message</h2>
+
+        <p>
+            Fill out the form below to prepare a message
+            about your electrical service needs.
+        </p>
+
+        <form id="contact-form">
+
+            <label for="name">Full Name:</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                required>
+
+            <label for="email">Email Address:</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                required>
+
+            <label for="message">Your Message:</label>
+            <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required></textarea>
+
+            <button type="submit">Prepare Message</button>
+
+        </form>
+
+        <p id="form-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section>
+        <h2>Our Service Area</h2>
+
+        <p>
+            Leimbach Electrical is based in Pratt, Kansas.
+            Our website highlights electrical services
+            for homes and businesses in the local area.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        &copy; 2026 Leimbach Electrical.
+        All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+    document.getElementById("contact-form")
+        .addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("form-status")
+                .textContent =
+                "Your message is ready. This demonstration form " +
+                "does not send messages yet.";
+        });
+</script>
+
+</body>
+</html>
